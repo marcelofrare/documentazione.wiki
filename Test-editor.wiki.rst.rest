@@ -14,7 +14,7 @@ importanti sono questi:
 
 \`Python \<\http://www.python.org>`_  → `Python <http://www.python.org>`_
 
-`literal font`
+\``carattere larghezza fissa\`` → ``carattere larghezza fissa``
 
 Quando dovete descrivere un comando da inserire nel terminale, è d'uso
 inserire il relativo testo all'interno di una cornice colorata, affinché
