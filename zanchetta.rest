@@ -11,28 +11,28 @@ documentazione.
 Regole generali
 ---------------
 
-1. | *Scrivere in italiano*
+1. | **Scrivere in italiano**:
    | Usare le regole della lingua italiana ed evitare, quando possibile,
      i termini inglesi.
 
-2. | *Scrivere in modo impersonale*
+2. | **Scrivere in modo impersonale**:
    | Evitare espressioni come "installa l'applicazione", "copiate il
      codice"; utilizzare invece espressioni come "installare
      l'applicazione", "copiare il codice".
 
-3. | *Less is more*
+3. | **Less is more**:
    | Evitare periodi eccessivamente lunghi, è invece consigliato l'uso
      di elenchi puntati o numerati, quando possibile. Questo permette di
      rendere chiari i passaggi da eseguire. Limitare inoltre al minimo
      indispensabile l'uso di immagini, col tempo dovranno essere
      aggiornate.
 
-4. | *Sfruttare le guide esistenti*
+4. | **Sfruttare le guide esistenti**:
    | Se nella propria guida deve essere inserita una procedura presente
      in un'altra pagina, evitare di duplicarla. Inserire invece un link
      alla guida esistente.
 
-5. | *Evitare il superfluo*
+5. | **Evitare il superfluo**:
    | La documentazione serve per spiegare aspetti più o meno complessi
      legati ad Odoo. Sono guide che permettono di eseguire procedure
      spesso complicate legate a moduli specifici, o aiutare gli utenti
