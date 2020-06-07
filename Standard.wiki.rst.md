@@ -10,7 +10,7 @@ Prima di iniziare!
 1. **Scrivi in lingua italiana**: utilizza al meglio le regole della lingua italiana, evitando quando possibile termini inglesi.
 2. **Scrivi in modo impersonale**: evita espressioni come *installa il modulo*, *copiate il testo*  utilizza invece espressioni come *installare il modulo*, *copiare il testo*.
 3. **Less is more**: per fare in modo che i passaggi da eseguire risultino chiari, evita periodi eccessivamente lunghi, utilizzando quando possibile elenchi puntati o numerati. Cerca di limitare il più possibile l'utilizzo di immagini, che col tempo andranno aggiornate.
-4. **Sfrutta le guide esistenti**: piuttosto che duplicare sulla tua guida una procedura presente in un'altra pagina, è preferibile inserire un link alla guida esistente.
+4. **Sfrutta le guide esistenti**: piuttosto che duplicare sulla tua guida una procedura presente in un'altra pagina, è preferibile inserire un link alla guida esistente.
 
 ``0. ``\ **``Copiare``\ `` ``\ ``è``\ `` ``\ ``una``\ `` ``\ ``virtù``**\ ``: le comunità di Software Libero condividono i codici sorgenti di tutto ciò che producono: programmi, disegni, testi, presentazioni. Lo stesso vale per il wiki! Se navigando nel wiki vedi uno stile grafico che ti piace guarda il codice e copialo! Nel menu a tendina ``\ **``Altre``\ `` ``\ ``azioni``**\ `` che trovi in alto seleziona ``\ **``Mostra``\ `` ``\ ``il``\ `` ``\ ``testo``\ `` ``\ ``grezzo``**\ ``, verrà visualizzato il sorgente della pagina da copiare a volontà! Non siamo a scuola, qua copiare è una virtù ;)``
 
