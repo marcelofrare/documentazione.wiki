@@ -1,12 +1,14 @@
-### Introduzione
+## Introduzione
 
-### Prerequisiti
+## Prerequisiti
 (es. serve modulo K)
 
-### Requisiti accessori
+## Requisiti accessori
 (es. serve modulo X per funzionalità Y
 
-### Configurazione
+## Configurazione
 
-### Descrizione funzionalità
+## Descrizione funzionalità
+### Paragrafo 1
+### Paragrafo 2
 
