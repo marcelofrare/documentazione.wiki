@@ -48,13 +48,24 @@ Paragrafo evidenziato
 
 Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  uno spazio:
 
- | Paragrafo uno:
- | ....
- | ....
+ | Linea uno:
+ | Linea due.
+ | Linea tre.
 
 
 Tabelle
 =======
+
+| \+------------+------------+-----------+
+| \| Titolo 1   | Titolo 2   | Titolo 3  |
+| \+============+============+===========+
+| \| valore 01  | valore 02  | valore 03 |
+| \+------------+------------+-----------+
+| \| valore 04  | valore 05  | valore 06 |
+| \+------------+------------+-----------+
+| \| valore 07  | valore 08  | valore 09 |
+| \+------------+------------+-----------+
+
 
 +------------+------------+-----------+
 | Titolo 1   | Titolo 2   | Titolo 3  |
@@ -70,4 +81,4 @@ Tabelle
 
 Per ulteriori approfondimenti:
 
-`https://docutils.sourceforge.io/docs/user/rst/quickref.html`_
+https://docutils.sourceforge.io/docs/user/rst/quickref.html
