@@ -38,9 +38,9 @@ Testo a capo
 
 Per forzare gli a capo alla fine di una riga, è necessario usare il tag | seguito da uno spazio ad inizio riga:
 
-| \| \ Linea uno.
-| \| \ Linea due.
-| Linea tre
+| ``| Linea uno.``
+| ``| Linea due.``
+| ``Linea tre``
 | → 
 | Linea uno.
 | Linea due.
@@ -52,11 +52,12 @@ Paragrafo evidenziato
 
 Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  altro spazio:
 
-| →\ | Linea uno.
-| →\ | Linea due.
-| →\ | Linea tre.
-| 
- 
+| ``| Linea uno.``
+| ``| Linea due.``
+| ``| Linea tre.``
+
+| → 
+
  | Linea uno.
  | Linea due.
  | Linea tre.
@@ -74,7 +75,10 @@ Tabelle
  +------------+------------+-----------+
  | valore 07  | valore 08  | valore 09 |
  +------------+------------+-----------+
+ | valore 10  | valore 11  | valore 12 |
+ +------------+------------+-----------+
 
+L'evidenza delle righe alterne è automatica.
 
 +------------+------------+-----------+
 | Titolo 1   | Titolo 2   | Titolo 3  |
@@ -85,7 +89,8 @@ Tabelle
 +------------+------------+-----------+
 | valore 07  | valore 08  | valore 09 |
 +------------+------------+-----------+
-
+| valore 10  | valore 11  | valore 12 |
++------------+------------+-----------+
 
 Immagini
 ========
