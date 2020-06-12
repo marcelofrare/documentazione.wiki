@@ -1,0 +1,54 @@
+===================
+Introduzione a rst
+===================
+I file readme nei moduli odoo/OCA sono in formato rst.
+
+Le formattazioni più frequentemente utilizzate sono queste:
+
+\*corsivo\* → *corsivo*
+
+\**grassetto\** → **grassetto**
+
+\`Python \<\http://www.python.org>`_  → `Python <http://www.python.org>`_
+
+\``carattere larghezza fissa\`` → ``carattere larghezza fissa``
+
+Titoli
+======
+
+I titoli dei paragrafi si ottengono inserendo il testo tra i segni di uguale (=), a seconda del numero dei segni, il titolo sarà di primo o di secondo livello:
+
+Primo livello
+-------------
+
+Secondo livello
+===============
+
+Elenchi puntati e numerati
+==========================
+
+La creazione di elenchi puntati e numerati è molto semplice, digitate all'inizio della riga un asterisco (\*) oppure un numero o una lettera maiuscola o minuscola seguita da un punto (1., a., A.)
+
+* primo punto
+* secondo punto
+
+3. punto tre
+4. punto cinque
+
+Testo a capo
+============
+
+Per forzare gli a capo è necessario usare il tag: |
+
+| Linea uno.
+| Linea due.
+
+
+Paragrafo evidenziato
+=====================
+
+Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag con uno spazio:
+
+ | Paragrafo uno:
+ | Prima linea paragrafo uno.
+ | Seconda linea paragrafo uno.
