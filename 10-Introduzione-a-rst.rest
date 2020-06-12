@@ -29,19 +29,18 @@ Elenchi puntati e numerati
 
 La creazione di elenchi puntati e numerati è molto semplice, digitate all'inizio della riga un asterisco (\*) oppure un numero o una lettera maiuscola o minuscola seguita da un punto (1., a., A.)
 
-* primo punto
-* secondo punto
+\* primo punto      →   1. primo punto
 
-3. punto tre
-4. punto cinque
+\* secondo punto    →   2. secondo punto
 
 Testo a capo
 ============
 
 Per forzare gli a capo è necessario usare il tag: |
 
-| Linea uno.
-| Linea due.
+\|\ Linea uno.  | Linea uno.
+
+\|\ Linea due.  | Linea due.
 
 
 Paragrafo evidenziato
