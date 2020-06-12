@@ -12,8 +12,8 @@ Prerequisiti
 -------------------
 Requisiti accessori
 -------------------
-Indicare requisiti opzionali necessari per l'attivazione di funzioni accessorie.
-Es. la configurazione opportuna di un altro modulo per la visualizzazione di un campo.
+| Indicare requisiti opzionali necessari per l'attivazione di funzioni accessorie.
+| Es. la configurazione opportuna di un altro modulo per la visualizzazione di un campo.
 
 --------------
 Configurazione
