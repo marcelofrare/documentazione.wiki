@@ -9,11 +9,12 @@
 ## Configurazione
 
 ## Descrizione funzionalità
-### Paragrafo 1
-![](https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png)
+### _Paragrafo_1_
+..image:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png
 
 _???_ dimensione immagine
-### Paragrafo 2
+### _Paragrafo_2_
+
 
 ## Risorse esterne
 (es. link a pagine che trattano il tema)
