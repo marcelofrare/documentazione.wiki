@@ -38,9 +38,13 @@ Testo a capo
 
 Per forzare gli a capo alla fine di una riga, è necessario usare il tag | seguito da uno spazio ad inizio riga:
 
-\| \ Linea uno.  → Linea uno.
-
-\| \ Linea due.  → Linea due.
+| \| \ Linea uno.
+| \| \ Linea due.
+| Linea tre
+| → 
+| Linea uno.
+| Linea due.
+Linea tre.
 
 
 Paragrafo evidenziato
