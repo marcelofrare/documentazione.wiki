@@ -3,7 +3,7 @@ Introduzione a rst
 ===================
 I file readme nei moduli odoo/OCA sono in formato rst.
 
-Le formattazioni più frequentemente utilizzate sono queste:
+Le formattazioni più utilizzate sono queste:
 
 \*corsivo\* → *corsivo*
 
