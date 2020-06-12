@@ -30,7 +30,7 @@ Suddividere la descrizione in paragrafi qualora le funzionalità siano diverse o
 _Paragrafo_2_
 ^^^^^^^^^^^^^^^^^
 | Inserire eventuali immagini preparandole con un minimo bordo nero per separarle dal testo.
-..image:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png 
+.. figure:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png 
 
 ---------------
 Risorse esterne
