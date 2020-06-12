@@ -20,5 +20,5 @@ Iniziare da copie di questi documenti mantenendo la sequenza delle sezioni, even
 `Modello per documento funzionale <http://github.com/marcelofrare/documentazione/wiki/36-Documento-funzionale>`_
 ----------------------------------------------------------------------------------------------------------------
 | Da utilizzare quando non ci si riferisce ad un modulo specifico ma ad una funzionalità più generica che utilizza più moduli.
-| Sezioni obbligatorie: 
+| Sezioni obbligatorie: Introduzione, Moduli coinvolti, Descrizione.
 | Esempio...
