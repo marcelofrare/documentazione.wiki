@@ -2,5 +2,5 @@
 Linee Guida
 -----------
 - Introduzione
-- Regole di scrittura
+- Regole tecniche di scrittura
 - Modelli di documenti
