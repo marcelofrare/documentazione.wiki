@@ -1,38 +1,42 @@
-============
+------------
 Introduzione
-============
+------------
+Descrizione sintetica della finalità del modulo.
 
 ------------
 Prerequisiti
 ------------
-(es. serve modulo K)
-
+Indicare requisiti necessari all'installazione come la presenza di certi moduli.
 
 -------------------
 Requisiti accessori
 -------------------
-(es. serve modulo X per funzionalità Y
+Indicare requisiti opzionali necessari per l'attivazione di funzioni accessorie.
+Es. la configurazione opportuna di un altro modulo per la visualizzazione di un campo.
 
 
------------------
+--------------
 Configurazione
------------------
+--------------
+Indicare come impostare le eventuali configurazioni del modulo ed eventualmente altri moduli in funzione di diversi modi di funzionamento.
 
 ------------------------
 Descrizione funzionalità
 ------------------------ 
+Descrizione dettagliata delle funzionalità.
+
 ^^^^^^^^^^^^^
 _Paragrafo_1_
 ^^^^^^^^^^^^^
-..image:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png
-
-_???_ dimensione immagine 
+Suddividere la descrizione in paragrafi qualora le funzionalità siano diverse o il flusso sia complesso
 
 ^^^^^^^^^^^^^^^^^
 _Paragrafo_2_
 ^^^^^^^^^^^^^^^^^
+Inserire eventuali immagini preparandole con un minimo bordo nero per separarle dal testo.
+..image:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png 
 
 ---------------
 Risorse esterne
 ---------------
-(es. link a pagine che trattano il tema)
+Inserire riferimenti a supporto o chiarimento dei contenuti del modulo come sigle/temini o link a risorse esterne.
