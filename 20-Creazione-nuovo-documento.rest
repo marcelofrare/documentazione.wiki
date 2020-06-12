@@ -5,3 +5,5 @@ Creazione traduzione documento esistente
 ------------------------------------
 Creazione nuovo documento funzionale
 ------------------------------------
+
+_???_ come strutturiamo la cartella delle immagini del documento
