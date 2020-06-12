@@ -3,6 +3,6 @@ Linee Guida
 -----------
 - Introduzione
 - Regole tecniche di scrittura
-- Procedure: creazione nuovo documento
-- Procedure: modifica documento esistente
+- Creazione nuovo documento
+- Modifica documento esistente
 - Modelli di riferimento
