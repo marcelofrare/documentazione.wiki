@@ -28,7 +28,7 @@ Descrizione dettagliata delle funzionalità.
 ^^^^^^^^^^^^^
 _Paragrafo_1_
 ^^^^^^^^^^^^^
-Suddividere la descrizione in paragrafi qualora le funzionalità siano diverse o il flusso sia complesso
+Suddividere la descrizione in paragrafi qualora le funzionalità siano diverse o il flusso sia complesso.
 
 ^^^^^^^^^^^^^^^^^
 _Paragrafo_2_
