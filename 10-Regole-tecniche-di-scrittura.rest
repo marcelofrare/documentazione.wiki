@@ -56,7 +56,7 @@ Lo stesso tag | pu√≤ essere utilizzato per creare un paragrafo evidenziato. Sar√
 Tabelle
 =======
 
-| \+------------+------------+-----------+
+| ``+------------+------------+-----------+``
 | \| Titolo 1   | Titolo 2   | Titolo 3  |
 | \+============+============+===========+
 | \| valore 01  | valore 02  | valore 03 |
