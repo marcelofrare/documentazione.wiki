@@ -10,6 +10,8 @@
 
 ## Descrizione funzionalità
 ### Paragrafo 1
+![](https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png)
+_???_ dimensione immagine
 ### Paragrafo 2
 
 ## Risorse esterne
