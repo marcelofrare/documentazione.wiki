@@ -87,6 +87,12 @@ Immagini
 
 Video
 =====
+È possibile citare un link a un video che si trova fuori dal file rst attraverso i tradizionali link.
+https://www.youtube.com/watch?v=F9qBdkNHd3A
+
+Anche i gif animati sono supportati:
+.. image:: https://user-images.githubusercontent.com/973709/48417193-09a1e080-e74a-11e8-8a0c-e73eb689b2fb.gif
+
 
 
 ----------------
