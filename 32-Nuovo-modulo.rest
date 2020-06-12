@@ -1,20 +1,38 @@
-## Introduzione
+============
+Introduzione
+============
 
-## Prerequisiti
+------------
+Prerequisiti
+------------
 (es. serve modulo K)
 
-## Requisiti accessori
+
+-------------------
+Requisiti accessori
+-------------------
 (es. serve modulo X per funzionalità Y
 
-## Configurazione
 
-## Descrizione funzionalità
-### _Paragrafo_1_
+-----------------
+Configurazione
+-----------------
+
+------------------------
+Descrizione funzionalità
+------------------------ 
+^^^^^^^^^^^^^
+_Paragrafo_1_
+^^^^^^^^^^^^^
 ..image:: https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png
 
-_???_ dimensione immagine
-### _Paragrafo_2_
+_???_ dimensione immagine 
 
+^^^^^^^^^^^^^^^^^
+_Paragrafo_2_
+^^^^^^^^^^^^^^^^^
 
-## Risorse esterne
+---------------
+Risorse esterne
+---------------
 (es. link a pagine che trattano il tema)
