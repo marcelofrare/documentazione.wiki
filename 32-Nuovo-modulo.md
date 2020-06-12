@@ -6,5 +6,7 @@
 ### Requisiti accessori
 (es. serve modulo X per funzionalità Y
 
+### Configurazione
+
 ### Descrizione funzionalità
 
