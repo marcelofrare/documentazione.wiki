@@ -12,3 +12,5 @@
 ### Paragrafo 1
 ### Paragrafo 2
 
+## Risorse esterne
+(es. link a pagine che trattano il tema)
