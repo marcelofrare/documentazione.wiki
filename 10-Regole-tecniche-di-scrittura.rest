@@ -48,7 +48,12 @@ Paragrafo evidenziato
 
 Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  uno spazio:
 
- | Linea uno:
+| \ | Linea uno.
+| \ | Linea due.
+| \ | Linea tre.
+| →
+ 
+ | Linea uno.
  | Linea due.
  | Linea tre.
 
