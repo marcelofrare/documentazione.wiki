@@ -1,1 +1,5 @@
-Welcome to the documentazione wiki!
+-----------
+Linee Guida
+-----------
+- Introduzione
+- Regole di scrittura
