@@ -6,7 +6,7 @@ Descrizione sintetica della finalità del modulo.
 ------------
 Prerequisiti
 ------------
-Indicare il modulo del quale si va ad estendere le funzionalità.
+Estende **nome_tecnico_modulo_esteso**
 Indicare requisiti necessari all'installazione come la presenza di certi moduli.
 
 -------------------
