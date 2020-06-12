@@ -1,3 +1,49 @@
-------------
+============
 Introduzione
-------------
+============
+
+In questo documento sono delineate una serie di linee guida alle quali attenersi nella documentazione dei moduli  Odoo/OCA.
+Nascono per estendere alla localizzazione in lingua italiana gli stessi principi di qualità alla base dello sviluppo dei moduli OCA.
+
+Sono state adeguate alla natura di applicativo web del software tenendo conto delle specifiche peculiarità di Odoo.
+
+Regole generali
+===============
+
+1. | **Scrivere in italiano**:
+   | Usare le regole della lingua italiana ed evitare, quando possibile,
+     i termini inglesi.
+
+2. | **Scrivere in modo impersonale**:
+   | Evitare espressioni come "installa l'applicazione", "copiate il
+     codice"; utilizzare invece espressioni come "installare
+     l'applicazione", "copiare il codice".
+
+3. | **Less is more**:
+   | Evitare periodi eccessivamente lunghi, è invece consigliato l'uso
+     di elenchi puntati o numerati, quando possibile. Questo permette di
+     rendere chiari i passaggi da eseguire. Limitare inoltre al minimo
+     indispensabile l'uso di immagini, col tempo dovranno essere
+     aggiornate.
+
+4. | **Sfruttare le guide esistenti**:
+   | Se nella propria guida deve essere inserita una procedura presente
+     in un'altra pagina, evitare di duplicarla. Inserire invece un link
+     alla guida esistente.
+
+5. | **Evitare il superfluo**:
+   | La documentazione serve per spiegare aspetti più o meno complessi
+     legati ad Odoo. Sono guide che permettono di eseguire procedure
+     spesso complicate legate a moduli specifici, o aiutare gli utenti
+     alla risoluzione dei problemi. Non è necessario creare documenti
+     per applicazioni già documentate o per procedure banali per le
+     quali non servono spiegazioni.
+
+
+Finalità
+========
+
+Lo scopo di questo documento è sia quello di rendere più facile effettuare nuove documentazioni, sia di agevolare la revisione di quelle esistenti. Le regole presenti sono il frutto di discussioni avvenute negli anni, non vogliono nè essere assolute nè definire norme troppo rigide a cui attenersi.
+Nella documentazione non c'è un'unica verità ma esistono molte sfumature diverse, e l'esperienza che viene maturata nel tempo aiuta ad apprezzarle.
+
+L'informazione è destinata sia a persone che si affacciano per la prima volta al mondo delle documentazioni tecniche che a quelli più esperti, perché definisce una base comune di regole su cui fare affidamento.
