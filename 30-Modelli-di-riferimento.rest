@@ -1,0 +1,20 @@
+Questi documenti rappresentano i modelli con i quali creare nuovi documenti.
+
+------------------------------------------------------------------------------------------------
+`Modello per nuovo modulo <http://github.com/marcelofrare/documentazione/wiki/32-Nuovo-modulo>`_
+------------------------------------------------------------------------------------------------
+Da utilizzare quando il modulo è una applicazione a se stante che introduce nuove funzionalità.
+Parti obbligatorie: Introduzione, Descrizione.
+Esempio...
+
+----------------------------------------------------------------------------------------------------------
+`Modello per modulo estensione <http://github.com/marcelofrare/documentazione/wiki/34-Estensione-modulo>`_
+----------------------------------------------------------------------------------------------------------
+Da utilizzare quando il modulo integra un modulo esistente estendendone o modificandole le funzionalità.
+Esempio...
+
+----------------------------------------------------------------------------------------------------------------
+`Modello per documento funzionale <http://github.com/marcelofrare/documentazione/wiki/36-Documento-funzionale>`_
+----------------------------------------------------------------------------------------------------------------
+Da utilizzare quando non ci si riferisce ad un modulo specifico ma ad una funzionalità più generica che utilizza più moduli.
+Esempio...
