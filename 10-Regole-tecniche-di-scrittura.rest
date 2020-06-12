@@ -1,3 +1,13 @@
+| #\ | Linea uno.
+
+* uno
+* due
+* tre
+
+| \ | Linea uno.
+
+ | Linea uno.
+
 ===================
 Introduzione a rst
 ===================
@@ -36,17 +46,17 @@ La creazione di elenchi puntati e numerati è molto semplice, digitate all'inizi
 Testo a capo
 ============
 
-Per forzare gli a capo è necessario usare il tag: |
+Per forzare gli a capo è necessario usare il tag | seguito da uno spazio
 
-\|\ Linea uno.  → Linea uno.
+\| \ Linea uno.  → Linea uno.
 
-\|\ Linea due.  → Linea due.
+\| \ Linea due.  → Linea due.
 
 
 Paragrafo evidenziato
 =====================
 
-Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  uno spazio:
+Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  altro spazio:
 
 | \ | Linea uno.
 | \ | Linea due.
@@ -57,20 +67,19 @@ Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sar�
  | Linea due.
  | Linea tre.
 
-
 Tabelle
 =======
+::
 
-| ``+------------+------------+-----------+``
-| ``| Titolo 1   | Titolo 2   | Titolo 3  |``
-| ``+============+============+===========+``
-| ``| valore 01  | valore 02  | valore 03 |``
-| ``+------------+------------+-----------+``
-| ``| valore 04  | valore 05  | valore 06 |``
-| ``+------------+------------+-----------+``
-| ``| valore 07  | valore 08  | valore 09 |``
-| ``+------------+------------+-----------+``
-
+| +------------+------------+-----------+
+| | Titolo 1   | Titolo 2   | Titolo 3  |
+| +============+============+===========+
+| | valore 01  | valore 02  | valore 03 |
+| +------------+------------+-----------+
+| | valore 04  | valore 05  | valore 06 |
+| +------------+------------+-----------+
+| | valore 07  | valore 08  | valore 09 |
+| +------------+------------+-----------+
 
 +------------+------------+-----------+
 | Titolo 1   | Titolo 2   | Titolo 3  |
@@ -111,3 +120,4 @@ https://www.youtube.com/watch?v=F9qBdkNHd3A
 Per ulteriori approfondimenti:
 
 https://docutils.sourceforge.io/docs/user/rst/quickref.html
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
