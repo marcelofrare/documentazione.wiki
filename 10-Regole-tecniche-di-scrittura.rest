@@ -77,6 +77,18 @@ Tabelle
 | valore 07  | valore 08  | valore 09 |
 +------------+------------+-----------+
 
+
+Immagini
+========
+| Per aggiungere un'immagine al file rst si utilizza il tag ``.. figure::``
+| seguito dal percorso e il nome del file immagine [*.jpg, *.png]
+|
+\ .. figure:: /account_tax_balance/static/description/tax_balance.png
+
+Video
+=====
+
+
 ----------------
 
 Per ulteriori approfondimenti:
