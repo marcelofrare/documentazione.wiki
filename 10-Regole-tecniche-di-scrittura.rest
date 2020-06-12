@@ -38,9 +38,9 @@ Testo a capo
 
 Per forzare gli a capo è necessario usare il tag: |
 
-\|\ Linea uno.  | Linea uno.
+\|\ Linea uno.  → Linea uno.
 
-\|\ Linea due.  | Linea due.
+\|\ Linea due.  → Linea due.
 
 
 Paragrafo evidenziato
