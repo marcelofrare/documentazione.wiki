@@ -1,8 +1,0 @@
------------
-Linee Guida
------------
-- Introduzione
-- Regole tecniche di scrittura
-- Creazione nuovo documento
-- Modifica documento esistente
-- Modelli di riferimento
