@@ -1,13 +1,3 @@
-| #\ | Linea uno.
-
-* uno
-* due
-* tre
-
-| \ | Linea uno.
-
- | Linea uno.
-
 ===================
 Introduzione a rst
 ===================
@@ -46,7 +36,7 @@ La creazione di elenchi puntati e numerati è molto semplice, digitate all'inizi
 Testo a capo
 ============
 
-Per forzare gli a capo è necessario usare il tag | seguito da uno spazio
+Per forzare gli a capo è necessario usare il tag | seguito da uno spazio:
 
 \| \ Linea uno.  → Linea uno.
 
@@ -58,10 +48,10 @@ Paragrafo evidenziato
 
 Lo stesso tag | può essere utilizzato per creare un paragrafo evidenziato. Sarà sufficiente precedere il tag di  altro spazio:
 
-| \ | Linea uno.
-| \ | Linea due.
-| \ | Linea tre.
-| →
+| →\ | Linea uno.
+| →\ | Linea due.
+| →\ | Linea tre.
+| 
  
  | Linea uno.
  | Linea due.
