@@ -39,4 +39,4 @@ Inserire eventuali immagini preparandole con un minimo bordo nero per separarle 
 ---------------
 Risorse esterne
 ---------------
-Inserire riferimenti a supporto o chiarimento dei contenuti del modulo come sigle/temini o link a risorse esterne.
+Inserire riferimenti a supporto o chiarimento dei contenuti del modulo come sigle/termini o link a risorse esterne.
