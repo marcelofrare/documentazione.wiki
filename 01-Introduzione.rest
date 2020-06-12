@@ -2,17 +2,14 @@
 Introduzione
 ============
 
-In questo documento sono delineate una serie di linee guida alle quali attenersi nella documentazione dei moduli  Odoo/OCA.
-Nascono per estendere alla localizzazione in lingua italiana gli stessi principi di qualità alla base dello sviluppo dei moduli OCA.
-
-Sono state adeguate alla natura di applicativo web del software tenendo conto delle specifiche peculiarità di Odoo.
+In questo documento sono delineate una serie di linee guida alle quali attenersi nella stesura della documentazione dei moduli  Odoo/OCA.
 
 Regole generali
 ===============
 
 1. | **Scrivere in italiano**:
-   | Usare le regole della lingua italiana ed evitare, quando possibile,
-     i termini inglesi.
+   | Per quanto riguarda i paragrafi in italiano, usare le regole della lingua 
+     italiana ed evitare, quando possibile,i termini inglesi.
 
 2. | **Scrivere in modo impersonale**:
    | Evitare espressioni come "installa l'applicazione", "copiate il
