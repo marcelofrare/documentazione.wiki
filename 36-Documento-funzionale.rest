@@ -6,8 +6,8 @@ Descrizione sintetica della finalità del modulo.
 ----------------
 Moduli coinvolti
 ----------------
-| Modulo **nome_tecnico_modulo**
-| Modulo **nome_tecnico_modulo**
+| Modulo **nome_tecnico_modulo** `sorgenti modulo <http://percorso_github_modulo>`_
+| Modulo **nome_tecnico_modulo** `sorgenti modulo <http://percorso_github_modulo>`_
 ...
 
 --------------
