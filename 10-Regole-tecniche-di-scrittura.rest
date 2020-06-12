@@ -87,10 +87,16 @@ Immagini
 
 Video
 =====
-È possibile citare un link a un video che si trova fuori dal file rst attraverso i tradizionali link.
+| Ci sono due alternative per inserire un video sul file .rst:
+
+| 1. citando il link al video che si trova fuori dal file rst attraverso i tradizionali link ipertestuali.
+|
+| ``https://www.youtube.com/watch?v=F9qBdkNHd3A``
 https://www.youtube.com/watch?v=F9qBdkNHd3A
 
-Anche i gif animati sono supportati:
+| 2. attraverso il tag ``.. image::`` si inseriscono le gif animati:
+| \ ``.. image:: https://user-images.githubusercontent.com/973709/48417193-09a1e080-e74a-11e8-8a0c-e73eb689b2fb.gif``
+|
 .. image:: https://user-images.githubusercontent.com/973709/48417193-09a1e080-e74a-11e8-8a0c-e73eb689b2fb.gif
 
 
