@@ -110,5 +110,5 @@ https://www.youtube.com/watch?v=F9qBdkNHd3A
 
 Per ulteriori approfondimenti:
 
-|https://docutils.sourceforge.io/docs/user/rst/quickref.html
-|https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+| https://docutils.sourceforge.io/docs/user/rst/quickref.html
+| https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
