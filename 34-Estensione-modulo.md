@@ -11,12 +11,13 @@ segnalare eventuali dipendenze da altri moduli
 
 ## Configurazione
 
+Indicare in maniera dettagliata per ogni funzionalita' la procedura di configurazione del modulo 
+
 ## Descrizione funzionalità
 ### Paragrafo 1
-![](https://github.com/marcelofrare/documentazione/blob/12.0/_static/images/wip.png)
 
-_???_ dimensione immagine
 ### Paragrafo 2
 
 ## Risorse esterne
-(es. link a pagine che trattano il tema)
+
+In questo campo indicare ogni riferimento esterno utile che permetta un miglior utilizzo del modulo ed un approfondimento delle sue funzionalita' specifiche 
