@@ -1,4 +1,4 @@
-Questi documenti rappresentano i modelli con i quali creare nuovi documenti.
+ Questi documenti rappresentano i modelli con i quali creare nuovi documenti.
  Iniziare da copie di questi documenti mantenendo la sequenza delle sezioni, eventualmente togliendo quelle non utilizzate.
 
 ------------------------------------------------------------------------------------------------
